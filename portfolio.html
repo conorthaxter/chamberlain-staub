@@ -219,6 +219,20 @@
   .work-card:hover .kb-single { filter: saturate(1.05) brightness(1); transform: scale(1.04); }
 
   /* No asset placeholder */
+  .text-card { cursor: default; }
+  .text-card-inner {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.7rem;
+    background: linear-gradient(135deg, #121211 0%, #1a1a19 100%);
+    border: 1px solid rgba(232,224,208,0.07);
+    text-align: center;
+  }
+  .text-card-title {
+    font-family: 'Playfair Display', serif; font-style: italic; font-weight: 900;
+    font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1; color: var(--cream);
+  }
+  .text-card-sub { font-size: 0.62rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--cream-dim); }
+  .text-card-role { font-size: 0.55rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--green); margin-top: 0.4rem; }
   .no-asset {
     position: absolute;
     inset: 0;
@@ -886,15 +900,14 @@
       <div class="card-info"><div class="card-role">Producer</div><div class="card-name">Bad Monkey S2 — Apple TV Sizzle</div></div>
     </a>
 
-    <div class="work-card reveal" data-category="branded">
+    <div class="work-card text-card reveal" data-category="branded">
       <div class="card-img-wrap">
-        <div class="no-asset">
-          <svg class="no-asset-icon" viewBox="0 0 24 24" fill="none" stroke="#e8e0d0" stroke-width="1.2"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="M10 9.5v5l4-2.5z"/></svg>
-          <span class="no-asset-text">Asset coming soon</span>
+        <div class="text-card-inner">
+          <div class="text-card-title">SAM</div>
+          <div class="text-card-sub">Limited Release Ad</div>
+          <div class="text-card-role">Director + Producer</div>
         </div>
       </div>
-      <div class="card-info-overlay"></div>
-      <div class="card-info"><div class="card-role">Director + Producer</div><div class="card-name">SAM Project — Political Ad</div></div>
     </div>
 
   </div>
